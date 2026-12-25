@@ -53,6 +53,7 @@ OpenCore `1.0.8` EFI configuration for **ASRock H610M-HDV/M.2 + Intel Core i3-12
 - ✅ **USB 2.0 & USB 3.0 Mapping** (12 mapped ports via `USBToolBox` v1.2.0 + `UTBMap.kext`: `HS01–HS04`, `HS06`, `HS08–HS09`, `HS14` Internal BT, `SS01–SS04` USB 3.0)
 - ✅ **OpenCanopy GUI Picker** (`Acidanthera\GoldenGate`, 3s timeout)
 - ✅ **macOS Tahoe OTA Updates** (tested updating to `26.7.5` with `RestrictEvents` `revpatch=sbvmm,cpuname`)
+- ✅ **Apple iServices** (iCloud, App Store, iMessage, FaceTime — requires your own generated `MacPro7,1` SMBIOS)
 - ✅ **Dual-Boot Friendly** (`CustomSMBIOSGuid = true` & `UpdateSMBIOSMode = Custom`)
 
 ### Not Working / Limitations
