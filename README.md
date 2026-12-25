@@ -98,6 +98,10 @@ This repository maintains separate branches for each macOS release:
 
 ## Notes & Troubleshooting
 
+- **Recommended Sleep / Power Settings (Post-Install)**: Run the following command in Terminal so Sleep/Wake works reliably without hibernation issues:
+  ```bash
+  sudo pmset -a hibernatemode 0 standby 0 autopoweroff 0 powernap 0
+  ```
 - **Bluetooth Cold Boot**: If Bluetooth shows off/unavailable after switching from Windows, perform a **full Shut Down and power on (cold boot)** so `RealtekBluetoothFirmware.kext` uploads clean firmware.
 - **OTA Updates**: If an OTA installer hangs during reboot, temporarily set `Enabled: false` for `RealtekBluetoothFirmware.kext` and `BlueToolFixup.kext`, complete the update, then re-enable them.
 - **Audio Layout**: If your H610M board variant has no audio with `layout-id = 98`, try `66` (or another valid layout for your Realtek codec).
