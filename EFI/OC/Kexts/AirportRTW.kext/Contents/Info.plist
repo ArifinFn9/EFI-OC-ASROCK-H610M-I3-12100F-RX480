@@ -71,10 +71,12 @@
 			<string>IOPCIEDeviceWrapper</string>
 			<key>IOResourceMatch</key>
 			<string>IOBSD</string>
+			<key>RTWAwdlEnabled</key>
+			<true/>
 		</dict>
 	</dict>
 	<key>LSMinimumSystemVersion</key>
-	<string>15.2</string>
+	<string>26.0</string>
 	<key>NSHumanReadableCopyright</key>
 	<string>Copyright © 2026 laobamac. Based on AirportRTW by OpenIntelWireless.</string>
 	<key>OSBundleLibraries</key>
