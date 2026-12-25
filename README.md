@@ -51,6 +51,7 @@ This repository maintains separate branches for each macOS release:
 - ✅ **Audio** (`AppleALC.kext`, `layout-id = 98`)
 - ✅ **USB 2.0 & USB 3.0 Mapping** (12 mapped ports via `USBToolBox` + `UTBMap.kext`: `HS01–HS04`, `HS06`, `HS08–HS09`, `HS14` Internal BT, `SS01–SS04` USB 3.0)
 - ✅ **macOS OTA Updates** (`RestrictEvents` with `revpatch=sbvmm,cpuname`)
+- ✅ **Apple iServices** (iCloud, App Store, iMessage, FaceTime — requires your own generated `MacPro7,1` SMBIOS)
 - ✅ **Dual-Boot Friendly** (`CustomSMBIOSGuid = true` & `UpdateSMBIOSMode = Custom`)
 
 ### Not Working / Limitations
