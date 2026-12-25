@@ -101,8 +101,12 @@ OpenCore `1.0.8` EFI configuration for **ASRock H610M-HDV/M.2 + Intel Core i3-12
 
 ---
 
-## OTA Update & Bluetooth Tips
+## Post-Install, OTA & Bluetooth Tips
 
+- **Recommended Sleep / Power Settings (Post-Install)**: Run the following command in Terminal so Sleep/Wake works reliably without hibernation issues:
+  ```bash
+  sudo pmset -a hibernatemode 0 standby 0 autopoweroff 0 powernap 0
+  ```
 - **OTA Updates**: Temporarily set `Enabled: false` for `RealtekBluetoothFirmware.kext` and `BlueToolFixup.kext` before starting an OTA update, then re-enable them after the update completes.
 - **Bluetooth Cold Boot**: Always do a **Shut Down → Power On (cold boot)** after enabling Bluetooth or booting from Windows so `RealtekBluetoothFirmware.kext` initializes cleanly.
 
